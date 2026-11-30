@@ -1777,7 +1777,7 @@
  {
   "id": "chasmantium-latifolium",
   "latin": "Chasmantium latifolium",
-  "hu": "",
+  "hu": "széleslevelű különösfű",
   "aliases": [],
   "note": "",
   "categories": [
@@ -1785,8 +1785,15 @@
   ],
   "image": "images/af889983ec.jpg",
   "credit": "iNaturalist: (c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
-  "alt": [
-   "széleslevelű különösfű (ChatGPT: gyanús)"
+  "more": [
+   {
+    "image": "images/08f421a4-f21.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/57c0a7fe-017.jpg",
+    "credit": "Saját feltöltés"
+   }
   ]
  },
  {
