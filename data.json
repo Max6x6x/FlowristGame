@@ -2011,7 +2011,7 @@
  },
  {
   "id": "moluccella-laevis",
-  "latin": "Moluccella laevis",
+  "latin": "Molucella laevis",
   "hu": "kagylóvirág",
   "aliases": [
    "csészetölcsér"
@@ -2034,6 +2034,10 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/129628750/large.jpeg",
     "credit": "iNaturalist: (c) רעות בן אלישר, some rights reserved (CC BY-NC), uploaded by רעות בן אלישר"
+   },
+   {
+    "image": "images/86afdd97-b68.jpg",
+    "credit": "Saját feltöltés"
    }
   ]
  },
