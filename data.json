@@ -4819,8 +4819,11 @@
  {
   "id": "hyacinthoides-hispanica",
   "latin": "Hyacinthoides hispanica",
-  "hu": "",
-  "aliases": [],
+  "hu": "spanyol kékcsengő",
+  "aliases": [
+   "spanyol harangvirág",
+   "spanyol kékharang"
+  ],
   "note": "",
   "categories": [
    "Hajtatott évelő dísznövények"
@@ -4840,9 +4843,6 @@
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/345789220/large.jpeg",
     "credit": "iNaturalist: (c) jltasset, some rights reserved (CC BY-NC), uploaded by jltasset"
    }
-  ],
-  "alt": [
-   "spanyol kékcsengő (ChatGPT: gyanús)"
   ]
  },
  {
