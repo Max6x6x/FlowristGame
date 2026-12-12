@@ -15605,8 +15605,8 @@
   "categories": [
    "Virágos cserepes dísznövények"
   ],
-  "image": "images/36f2e3c2f8.jpg",
-  "credit": "iNaturalist: (c) Pat Enright, some rights reserved (CC BY-NC), uploaded by Pat Enright",
+  "image": "images/d710106c-92f.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/57580058/large.jpg",
@@ -15615,14 +15615,9 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/446744694/large.jpeg",
     "credit": "iNaturalist: (c) DVG, some rights reserved (CC BY-NC), uploaded by DVG"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/203969344/large.jpeg",
-    "credit": "iNaturalist: (c) Michelle Delaloye, some rights reserved (CC BY-NC), uploaded by Michelle Delaloye"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "spathiphyllum-wallisii",
