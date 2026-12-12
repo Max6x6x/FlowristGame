@@ -15249,15 +15249,16 @@
  {
   "id": "passiflora-caerulea",
   "latin": "Passiflora caerulea",
-  "hu": "kék golgotavirág",
-  "aliases": [],
+  "hu": "golgotavirág",
+  "aliases": [
+   "kék golgotavirág"
+  ],
   "note": "",
   "categories": [
    "Virágos cserepes dísznövények"
   ],
   "image": "images/11d8ab543d.jpg",
   "credit": "iNaturalist: (c) Gustavo Fernando Durán, some rights reserved (CC BY-NC-SA)",
-  "verify": true,
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/380792577/large.jpg",
@@ -15266,14 +15267,7 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/234447492/large.jpeg",
     "credit": "iNaturalist: (c) Norberto Muzzachiodi, some rights reserved (CC BY-NC), uploaded by Norberto Muzzachiodi"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/59317442/large.jpeg",
-    "credit": "iNaturalist: (c) Stephen Thorpe, some rights reserved (CC BY), uploaded by Stephen Thorpe"
    }
-  ],
-  "alt": [
-   "golgotavirág (Schmidt Gábor)"
   ]
  },
  {
