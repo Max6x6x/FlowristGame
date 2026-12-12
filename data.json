@@ -10916,7 +10916,7 @@
  {
   "id": "cissus-antarctica",
   "latin": "Cissus antarctica",
-  "hu": "ausztrál szobaszőlő",
+  "hu": "Ausztrál kúszóka",
   "aliases": [
    "kenguruszőlő"
   ],
@@ -10924,10 +10924,15 @@
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/437437fff5.jpg",
-  "credit": "Wikimedia Commons: Cissus antarctica.jpg",
+  "image": "images/a39d7255-b6e.jpg",
+  "credit": "Saját feltöltés",
   "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "more": [
+   {
+    "image": "images/9f399660-12f.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ]
  },
  {
   "id": "cissus-rhombifolia",
