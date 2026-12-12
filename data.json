@@ -10816,26 +10816,25 @@
  {
   "id": "ceropegia-sandersonii",
   "latin": "Ceropegia sandersonii",
-  "hu": "ejtőernyővirág",
+  "hu": "Esernyős gyertyavirág",
   "aliases": [],
   "note": "",
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/06d5d71cb2.jpg",
-  "credit": "iNaturalist: (c) Dietmut  Teijgeman-Hansen, some rights reserved (CC BY-NC-ND)",
+  "image": "images/b06c56b5-7c2.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/245650782/large.jpeg",
     "credit": "iNaturalist: (c) Rob Palmer, some rights reserved (CC BY-NC-SA), uploaded by Rob Palmer"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/65985452/large.jpeg",
-    "credit": "iNaturalist: (c) Karen Kennedy, some rights reserved (CC BY-NC), uploaded by Karen Kennedy"
+    "image": "images/e5b851c9-abb.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "ceropegia-woodii",
