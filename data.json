@@ -9739,8 +9739,10 @@
  {
   "id": "adiantum-tenerum",
   "latin": "Adiantum tenerum",
-  "hu": "vénuszfodorka",
-  "aliases": [],
+  "hu": "Lilanyelű vénuszfodorka",
+  "aliases": [
+   "Vénuszhajpáfrány"
+  ],
   "note": "",
   "categories": [
    "Páfrányok"
@@ -9749,8 +9751,8 @@
   "credit": "iNaturalist: (c) Leon Perrie, some rights reserved (CC BY-NC), uploaded by Leon Perrie",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/24784219/large.jpg",
-    "credit": "iNaturalist: (c) nazariocarlos, some rights reserved (CC BY-NC), uploaded by nazariocarlos"
+    "image": "images/d80ed504-1a7.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/6517783/large.jpg",
@@ -9761,11 +9763,7 @@
     "credit": "iNaturalist: (c) Magne Flåten, some rights reserved (CC BY-NC-SA), uploaded by Magne Flåten"
    }
   ],
-  "src": "Maszlay: Virágkötő OKJ 2021 növénylista",
-  "verify": true,
-  "alt": [
-   "finomlombú vénuszfodorka (Schmidt Gábor)"
-  ]
+  "src": "Maszlay: Virágkötő OKJ 2021 növénylista"
  },
  {
   "id": "asplenium-nidus",
