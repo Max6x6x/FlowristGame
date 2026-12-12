@@ -8823,27 +8823,27 @@
  {
   "id": "araucaria-heterophylla",
   "latin": "Araucaria heterophylla",
-  "hu": "Norfolk-szigeti araukária",
+  "hu": "szobafenyő",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/40eb92003e.jpg",
-  "credit": "iNaturalist: (c) Jens Sommer-Knudsen, some rights reserved (CC BY-NC), uploaded by Jens Sommer-Knudsen",
+  "image": "images/419efcf6-ba6.jpg",
+  "credit": "Saját feltöltés",
   "verify": true,
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/250438081/large.jpg",
-    "credit": "iNaturalist: (c) bertknot, some rights reserved (CC BY-SA)"
+    "image": "images/4e9217eb-9cc.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/178861722/large.jpg",
     "credit": "iNaturalist: (c) rustleowl, some rights reserved (CC BY-NC)"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/61695996/large.jpg",
-    "credit": "iNaturalist: (c) jkuo, some rights reserved (CC BY-NC)"
+    "image": "images/40cca864-4f5.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
   "alt": [
