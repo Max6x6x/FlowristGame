@@ -11874,19 +11874,15 @@
   "categories": [
    "Vágott zöldek"
   ],
-  "image": "images/2a9ff95fa9.jpg",
-  "credit": "iNaturalist: (c) Steve Taylor, some rights reserved (CC BY-NC), uploaded by Steve Taylor",
+  "image": "images/03cf0d30-4e6.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/104953542/large.jpeg",
-    "credit": "iNaturalist: (c) Dave Holland, some rights reserved (CC BY-NC), uploaded by Dave Holland"
+    "image": "images/e5d49585-4a1.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/331533227/large.jpg",
-    "credit": "iNaturalist: (c) Dean Nicolle, some rights reserved (CC BY-NC), uploaded by Dean Nicolle"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/68350388/large.jpg",
     "credit": "iNaturalist: (c) Dean Nicolle, some rights reserved (CC BY-NC), uploaded by Dean Nicolle"
    }
   ]
