@@ -12018,15 +12018,16 @@
  {
   "id": "myrtus-communis",
   "latin": "Myrtus communis",
-  "hu": "közönséges mirtusz",
-  "aliases": [],
+  "hu": "mirtusz",
+  "aliases": [
+   "közönséges mirtusz"
+  ],
   "note": "",
   "categories": [
    "Vágott zöldek"
   ],
-  "image": "images/ef4e8780d6.jpg",
-  "credit": "iNaturalist: (c) Daniel Macías Gómez, some rights reserved (CC BY), uploaded by Daniel Macías Gómez",
-  "verify": true,
+  "image": "images/4b13c0d1-7f3.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/173645997/large.jpeg",
