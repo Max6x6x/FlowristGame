@@ -11773,7 +11773,7 @@
  {
   "id": "aspidistra-elatior",
   "latin": "Aspidistra elatior",
-  "hu": "közönséges kukoricalevél",
+  "hu": "kukoricalevél",
   "aliases": [],
   "note": "",
   "categories": [
@@ -11789,10 +11789,6 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/74337335/large.jpeg",
     "credit": "iNaturalist: (c) amelor, some rights reserved (CC BY-NC)"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/37624919/large.jpg",
-    "credit": "iNaturalist: (c) Eric Keith, some rights reserved (CC BY-NC), uploaded by Eric Keith"
    }
   ]
  },
