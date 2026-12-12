@@ -11116,12 +11116,12 @@
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/3d65ec330a.jpg",
-  "credit": "iNaturalist: (c) Melissa Tulig, some rights reserved (CC BY-NC), uploaded by Melissa Tulig",
+  "image": "images/eb8c042f-f32.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/311089345/large.jpg",
-    "credit": "iNaturalist: (c) Thomas Shahan, some rights reserved (CC BY-NC), uploaded by Thomas Shahan"
+    "image": "images/aa7abe4d-8ed.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/243086484/large.jpg",
@@ -11132,8 +11132,7 @@
     "credit": "iNaturalist: (c) Lena Struwe, some rights reserved (CC BY-SA), uploaded by Lena Struwe"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "philodendron-scandens",
