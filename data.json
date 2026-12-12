@@ -9150,23 +9150,24 @@
  {
   "id": "cyperus-papyrus",
   "latin": "Cyperus papyrus",
-  "hu": "papiruszsás",
-  "aliases": [],
+  "hu": "papirusz",
+  "aliases": [
+   "papiruszsás"
+  ],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/3a8d425a8b.jpg",
-  "credit": "iNaturalist: (c) Shaun Swanepoel, some rights reserved (CC BY), uploaded by Shaun Swanepoel",
-  "verify": true,
+  "image": "images/5302bea7-90f.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/13488419/large.jpeg",
-    "credit": "iNaturalist: (c) Shaun Swanepoel, some rights reserved (CC BY), uploaded by Shaun Swanepoel"
+    "image": "images/4918138f-638.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/54690761/large.jpg",
-    "credit": "iNaturalist: (c) Mike Plagens, some rights reserved (CC BY-NC), uploaded by Mike Plagens"
+    "image": "images/c30f2815-7fd.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/12997598/large.jpeg",
