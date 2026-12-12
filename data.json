@@ -11374,7 +11374,9 @@
   "id": "zebrina-pendula",
   "latin": "Zebrina pendula",
   "hu": "zebrapletyka",
-  "aliases": [],
+  "aliases": [
+   "Zebrina"
+  ],
   "note": "",
   "categories": [
    "Ámpolnanövények"
@@ -11382,7 +11384,6 @@
   "image": "images/1d669465-68f.jpg",
   "credit": "Saját feltöltés",
   "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true,
   "more": [
    {
     "image": "images/f226a4b8-16c.jpg",
