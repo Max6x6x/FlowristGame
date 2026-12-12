@@ -12244,7 +12244,7 @@
  {
   "id": "ruscus-hypophyllum",
   "latin": "Ruscus hypophyllum",
-  "hu": "Nyugati csodabogyó",
+  "hu": "Lónyelvű csodabogyó",
   "aliases": [],
   "note": "egy szúrós tüskék nélküli, örökzöld cserje, amelynek fényes, sötétzöld levélszerű hajtásait (fillokládiumait) tartós és rugalmas vágott zöldként",
   "categories": [
@@ -12258,12 +12258,12 @@
     "credit": "iNaturalist: (c) laurha, some rights reserved (CC BY)"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/342886/large.jpg",
-    "credit": "iNaturalist: no rights reserved"
+    "image": "images/36f503a3-963.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/180995186/large.jpeg",
-    "credit": "iNaturalist: (c) Dyhia YOUSFI, some rights reserved (CC BY), uploaded by Dyhia YOUSFI"
+    "image": "images/4e7473ce-db9.jpg",
+    "credit": "Saját feltöltés"
    }
   ]
  },
