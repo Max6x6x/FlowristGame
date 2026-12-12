@@ -9662,30 +9662,21 @@
  {
   "id": "selaginella-martensii",
   "latin": "Selaginella martensii",
-  "hu": "felálló csipkeharaszt",
+  "hu": "csipkeharaszt",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/692030df87.jpg",
-  "credit": "iNaturalist: (c) Pedro, some rights reserved (CC BY-NC), uploaded by Pedro",
+  "image": "images/7e9f2866-b13.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/2074984/large.jpg",
-    "credit": "iNaturalist: (c) Dr. Juan Carlos Olivo Escudero, some rights reserved (CC BY-NC), uploaded by Dr. Juan Carlos Olivo Escudero"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/2018065/large.JPG",
-    "credit": "iNaturalist: (c) Pedro, some rights reserved (CC BY-NC), uploaded by Pedro"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/2074983/large.jpg",
-    "credit": "iNaturalist: (c) Dr. Juan Carlos Olivo Escudero, some rights reserved (CC BY-NC), uploaded by Dr. Juan Carlos Olivo Escudero"
+    "image": "images/892f7ebc-543.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "Schmidt Gábor",
-  "verify": true
+  "src": "Schmidt Gábor"
  },
  {
   "id": "stromanthe-sanguinea",
