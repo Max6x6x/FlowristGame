@@ -15197,7 +15197,7 @@
  {
   "id": "medinilla-magnifica",
   "latin": "Medinilla magnifica",
-  "hu": "óriás medinilla",
+  "hu": "Pompás medinilla",
   "aliases": [],
   "note": "",
   "categories": [
@@ -15205,15 +15205,14 @@
   ],
   "image": "images/fabcd4c122.jpg",
   "credit": "iNaturalist: (c) lanananan, some rights reserved (CC BY-NC)",
-  "verify": true,
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/288084972/large.jpg",
-    "credit": "iNaturalist: (c) riverotters, some rights reserved (CC BY-NC)"
+    "image": "images/cde0e0de-23a.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/74782799/large.jpg",
-    "credit": "iNaturalist: (c) rdemeo, some rights reserved (CC BY-NC)"
+    "image": "images/2a338d3b-4dd.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/50553644/large.jpg",
