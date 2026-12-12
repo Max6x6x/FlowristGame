@@ -11154,30 +11154,23 @@
  {
   "id": "rhipsalis-sp",
   "latin": "Rhipsalis sp.",
-  "hu": "",
+  "hu": "Vesszőkaktusz",
   "aliases": [],
   "note": "",
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/178e48a25a.jpg",
-  "credit": "iNaturalist: (c) Maria Isabel Weyermanns, some rights reserved (CC BY-NC), uploaded by Maria Isabel Weyermanns",
+  "image": "images/7cfbce83-2b3.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/185571160/large.jpg",
     "credit": "iNaturalist: (c) Diego Monsores, some rights reserved (CC BY-NC), uploaded by Diego Monsores"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/179046407/large.jpg",
-    "credit": "iNaturalist: (c) Adriano Silvério, some rights reserved (CC BY-NC), uploaded by Adriano Silvério"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/193688046/large.jpg",
-    "credit": "iNaturalist: (c) Diego Monsores, some rights reserved (CC BY-NC), uploaded by Diego Monsores"
+    "image": "images/d0c98554-6de.jpg",
+    "credit": "Saját feltöltés"
    }
-  ],
-  "alt": [
-   "vesszőkaktuszfaj (ChatGPT: csoportszintű)"
   ]
  },
  {
