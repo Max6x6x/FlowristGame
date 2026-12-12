@@ -11798,24 +11798,15 @@
   "categories": [
    "Vágott zöldek"
   ],
-  "image": "images/01340aae44.jpg",
-  "credit": "iNaturalist: (c) lerc-1, some rights reserved (CC BY-NC), uploaded by lerc-1",
+  "image": "images/f8637e1b-02d.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/56700070/large.jpeg",
-    "credit": "iNaturalist: no rights reserved, uploaded by 葉子"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/215944017/large.jpeg",
-    "credit": "iNaturalist: (c) Joshua, some rights reserved (CC BY-NC), uploaded by Joshua"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/61299093/large.jpg",
-    "credit": "iNaturalist: (c) Justyn Stahl, some rights reserved (CC BY-NC), uploaded by Justyn Stahl"
+    "image": "images/6232abd3-f91.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "danae-racemosa",
