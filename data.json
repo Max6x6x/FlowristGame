@@ -15578,15 +15578,22 @@
   "id": "senecio-cruentus",
   "latin": "Senecio cruentus",
   "hu": "cinerária",
-  "aliases": [],
+  "aliases": [
+   "csodaszem"
+  ],
   "note": "",
   "categories": [
    "Virágos cserepes dísznövények"
   ],
-  "image": "images/1029e7ea65.jpg",
-  "credit": "Wikimedia Commons: Illustration Senecio vulgaris0.jpg",
+  "image": "images/1e5f15c5-22d.jpg",
+  "credit": "Saját feltöltés",
   "src": "Maszlay: Virágkötő OKJ 2021 növénylista",
-  "verify": true
+  "more": [
+   {
+    "image": "images/254a3f3e-bd4.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ]
  },
  {
   "id": "sinningia-hybrida",
