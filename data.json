@@ -10942,24 +10942,22 @@
  {
   "id": "basella-rubra",
   "latin": "Basella rubra",
-  "hu": "vörös bazella",
-  "aliases": [
-   "malabári spenót"
-  ],
+  "hu": "malabári spenót",
+  "aliases": [],
   "note": "",
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/ef5236a03f.jpg",
-  "credit": "iNaturalist: no rights reserved, uploaded by 葉子",
+  "image": "images/a255842d-98c.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/246910701/large.jpeg",
     "credit": "iNaturalist: (c) Pierre-Louis Stenger, some rights reserved (CC BY-NC), uploaded by Pierre-Louis Stenger"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/35330319/large.jpeg",
-    "credit": "iNaturalist: (c) 避暑山莊, some rights reserved (CC BY-NC), uploaded by 避暑山莊"
+    "image": "images/18a7159d-402.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/36388436/large.jpg",
