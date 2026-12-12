@@ -9868,26 +9868,19 @@
  {
   "id": "doryopteris-cordata",
   "latin": "Doryopteris cordata",
-  "hu": "",
+  "hu": "antenna páfrány",
   "aliases": [],
   "note": "",
   "categories": [
    "Páfrányok"
   ],
-  "image": "images/16930a558b.jpg",
-  "credit": "iNaturalist: (c) Troos van der Merwe, some rights reserved (CC BY-NC), uploaded by Troos van der Merwe",
+  "image": "images/35e8c908-57b.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/113330126/large.jpg",
-    "credit": "iNaturalist: (c) Kevin Faccenda, some rights reserved (CC BY), uploaded by Kevin Faccenda"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/136098327/large.jpg",
-    "credit": "iNaturalist: (c) Kevin Faccenda, some rights reserved (CC BY), uploaded by Kevin Faccenda"
+    "image": "images/3b198e85-d02.jpg",
+    "credit": "Saját feltöltés"
    }
-  ],
-  "alt": [
-   "antenna-páfrány (ChatGPT: pontosítandó)"
   ]
  },
  {
