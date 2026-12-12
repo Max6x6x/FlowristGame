@@ -11540,26 +11540,18 @@
  {
   "id": "asparagus-umbellatus",
   "latin": "Asparagus umbellatus",
-  "hu": "ernyős aszparágusz",
+  "hu": "Félcserjés aszparágusz",
   "aliases": [],
   "note": "",
   "categories": [
    "Vágott zöldek"
   ],
-  "image": "images/96a7313290.jpg",
-  "credit": "iNaturalist: (c) Stefan Neuwirth, some rights reserved (CC BY-NC), uploaded by Stefan Neuwirth",
+  "image": "images/732060b1-69a.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/178395426/large.jpeg",
-    "credit": "iNaturalist: (c) Vítor Jorge, some rights reserved (CC BY), uploaded by Vítor Jorge"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/38792646/large.jpg",
-    "credit": "iNaturalist: (c) Stefan Neuwirth, some rights reserved (CC BY-NC), uploaded by Stefan Neuwirth"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/178395437/large.jpeg",
-    "credit": "iNaturalist: (c) Vítor Jorge, some rights reserved (CC BY), uploaded by Vítor Jorge"
+    "image": "images/0d755ffe-5d9.jpg",
+    "credit": "Saját feltöltés"
    }
   ]
  },
