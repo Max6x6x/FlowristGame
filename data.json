@@ -11109,7 +11109,7 @@
  {
   "id": "monstera-obliqua",
   "latin": "Monstera obliqua",
-  "hu": "",
+  "hu": "Monstera OB",
   "aliases": [],
   "note": "",
   "categories": [
@@ -11119,20 +11119,9 @@
   "credit": "iNaturalist: (c) Ana Maria Benavides, some rights reserved (CC BY-NC), uploaded by Ana Maria Benavides",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/100586986/large.jpeg",
-    "credit": "iNaturalist: (c) Thorsten Usée, some rights reserved (CC BY-NC), uploaded by Thorsten Usée"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/249369079/large.jpeg",
-    "credit": "iNaturalist: (c) Mike Steinmann, some rights reserved (CC BY-ND), uploaded by Mike Steinmann"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/100587210/large.jpeg",
-    "credit": "iNaturalist: (c) Thorsten Usée, some rights reserved (CC BY-NC), uploaded by Thorsten Usée"
+    "image": "images/7ad8fb42-4ed.jpg",
+    "credit": "Saját feltöltés"
    }
-  ],
-  "alt": [
-   "ferdelevelű monstera (ChatGPT: leíró, nem hivatalos)"
   ]
  },
  {
