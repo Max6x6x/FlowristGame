@@ -11474,22 +11474,18 @@
  {
   "id": "asparagus-falcatus",
   "latin": "Asparagus falcatus",
-  "hu": "sarlós spárga (aszparágusz)",
+  "hu": "Sarlós aszparágusz",
   "aliases": [],
   "note": "",
   "categories": [
    "Vágott zöldek"
   ],
-  "image": "images/3cacd5fb4c.jpg",
-  "credit": "iNaturalist: (c) Mahomed Desai, some rights reserved (CC BY), uploaded by Mahomed Desai",
+  "image": "images/5763b22f-5ae.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/30744174/large.jpeg",
     "credit": "iNaturalist: (c) Craig Peter, some rights reserved (CC BY-NC), uploaded by Craig Peter"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/388433479/large.jpg",
-    "credit": "iNaturalist: (c) chris_rob, some rights reserved (CC BY-NC)"
    }
   ]
  },
