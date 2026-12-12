@@ -10570,7 +10570,9 @@
   "id": "echinocactus-grusonii",
   "latin": "Echinocactus grusonii",
   "hu": "óriás sünkaktusz",
-  "aliases": [],
+  "aliases": [
+   "Anyósülés kaktusz"
+  ],
   "note": "",
   "categories": [
    "Kaktuszok, pozsgások"
@@ -10578,7 +10580,12 @@
   "image": "images/e7652af42b.jpg",
   "credit": "Wikimedia Commons: .00 2563 Kaktus (Echinocactus grusonii).jpg",
   "src": "Schmidt Gábor",
-  "verify": true
+  "more": [
+   {
+    "image": "images/303ce7f8-94a.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ]
  },
  {
   "id": "gymnocalycium-sp",
