@@ -10460,7 +10460,7 @@
  {
   "id": "crassula-ovata",
   "latin": "Crassula ovata",
-  "hu": "Majomfa",
+  "hu": "Pozsgafa",
   "aliases": [],
   "note": "",
   "categories": [
@@ -10468,23 +10468,19 @@
   ],
   "image": "images/46268f4b99.jpg",
   "credit": "iNaturalist: (c) sea-kangaroo, some rights reserved (CC BY-NC-ND), uploaded by sea-kangaroo",
-  "verify": true,
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/126892897/large.jpeg",
-    "credit": "iNaturalist: (c) Adriaan Grobler, some rights reserved (CC BY-NC), uploaded by Adriaan Grobler"
+    "image": "images/d479f9ba-f95.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/377930/large.jpg",
-    "credit": "iNaturalist: (c) James Gaither, some rights reserved (CC BY-NC-ND)"
+    "image": "images/807085f2-ad6.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/114022144/large.jpeg",
     "credit": "iNaturalist: (c) chloeguidi9, some rights reserved (CC BY-NC)"
    }
-  ],
-  "alt": [
-   "fás pozsga (Schmidt Gábor)"
   ]
  },
  {
