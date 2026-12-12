@@ -10839,7 +10839,7 @@
  {
   "id": "ceropegia-woodii",
   "latin": "Ceropegia woodii",
-  "hu": "szívlevelű gyertyavirág",
+  "hu": "Ámpolna gyertyavirág",
   "aliases": [
    "szívek lánca"
   ],
@@ -10847,20 +10847,19 @@
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/d87fddc346.jpg",
-  "credit": "iNaturalist: (c) David Midgley, some rights reserved (CC BY-NC-ND)",
+  "image": "images/d17571fe-acc.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/15719296/large.jpg",
-    "credit": "iNaturalist: (c) graham_g, some rights reserved (CC BY-NC)"
+    "image": "images/50dc8f24-b28.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/79008192/large.jpeg",
     "credit": "iNaturalist: (c) katiuska19, some rights reserved (CC BY-NC), uploaded by katiuska19"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "chlorophytum-comosum",
