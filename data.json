@@ -9383,30 +9383,21 @@
  {
   "id": "ficus-microcarpa",
   "latin": "Ficus microcarpa",
-  "hu": "kislevelű fikusz",
+  "hu": "Ginseng fikusz",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/fcc7df8ccc.jpg",
-  "credit": "iNaturalist: no rights reserved, uploaded by 葉子",
+  "image": "images/8ee52e1c-7e2.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/59599616/large.jpg",
-    "credit": "iNaturalist: (c) beingplace, some rights reserved (CC BY-NC), uploaded by beingplace"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/61482411/large.jpeg",
-    "credit": "iNaturalist: (c) Shiwalee Samant, some rights reserved (CC BY-NC), uploaded by Shiwalee Samant"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/133101305/large.jpg",
-    "credit": "iNaturalist: (c) Dinesh Valke, some rights reserved (CC BY-NC-SA)"
+    "image": "images/432f1414-b08.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "ficus-lyrata",
