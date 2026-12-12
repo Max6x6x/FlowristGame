@@ -11031,7 +11031,7 @@
   "latin": "Hedera canariensis",
   "hu": "kanári borostyán",
   "aliases": [
-   "szobaborostyán"
+   "Kanári szigeteki szobaborostyán"
   ],
   "note": "",
   "categories": [
@@ -11041,16 +11041,12 @@
   "credit": "iNaturalist: (c) wormsy, some rights reserved (CC BY-NC), uploaded by wormsy",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/249819540/large.jpg",
-    "credit": "iNaturalist: (c) Andriy Kovalchuk, some rights reserved (CC BY-NC), uploaded by Andriy Kovalchuk"
+    "image": "images/4ce8b586-415.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/249819535/large.jpg",
     "credit": "iNaturalist: (c) Andriy Kovalchuk, some rights reserved (CC BY-NC), uploaded by Andriy Kovalchuk"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/255805787/large.jpeg",
-    "credit": "iNaturalist: (c) David G. del Olmo, some rights reserved (CC BY-NC), uploaded by David G. del Olmo"
    }
   ],
   "src": "Maszlay: Virágkötő OKJ 2021 növénylista"
