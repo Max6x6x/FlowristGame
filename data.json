@@ -10541,18 +10541,20 @@
  {
   "id": "echeveria-sp",
   "latin": "Echeveria sp.",
-  "hu": "",
-  "aliases": [],
+  "hu": "Fáskövirózsa",
+  "aliases": [
+   "Amarikai kövirózsa"
+  ],
   "note": "",
   "categories": [
    "Kaktuszok, pozsgások"
   ],
-  "image": "images/6fab87bb56.jpg",
-  "credit": "iNaturalist: (c) The Ruth Bancroft Garden, some rights reserved (CC BY-NC)",
+  "image": "images/4a8ce82b-e2e.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/9394890/large.jpeg",
-    "credit": "iNaturalist: (c) Jorge Rojas S., some rights reserved (CC BY-NC), uploaded by Jorge Rojas S."
+    "image": "images/e6d5d249-1ba.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/1542029/large.JPG",
@@ -10562,9 +10564,6 @@
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/2627444/large.JPG",
     "credit": "iNaturalist: (c) Juan Carlos López Domínguez, some rights reserved (CC BY-NC), uploaded by Juan Carlos López Domínguez"
    }
-  ],
-  "alt": [
-   "fáskövirózsafaj (echeveriafaj) (ChatGPT: csoportszintű)"
   ]
  },
  {
