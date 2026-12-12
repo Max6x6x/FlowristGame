@@ -11204,24 +11204,23 @@
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/f9556683d0.jpg",
-  "credit": "iNaturalist: (c) James Gaither, some rights reserved (CC BY-NC-ND)",
+  "image": "images/3663faed-46c.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/266174050/large.jpeg",
     "credit": "iNaturalist: (c) ryotaro_suzuki, some rights reserved (CC BY-NC)"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/78989760/large.jpeg",
-    "credit": "iNaturalist: (c) 空猫, some rights reserved (CC BY-NC), uploaded by 空猫"
+    "image": "images/e6151f0a-289.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/41219101/large.jpg",
     "credit": "iNaturalist: (c) yasqra, some rights reserved (CC BY-NC)"
    }
   ],
-  "src": "Schmidt Gábor",
-  "verify": true
+  "src": "Schmidt Gábor"
  },
  {
   "id": "scindapsus-pictus",
