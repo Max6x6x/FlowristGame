@@ -10027,8 +10027,10 @@
  {
   "id": "platycerium-elephantotis",
   "latin": "Platycerium elephantotis",
-  "hu": "elefántfül-szarvasagancspáfrány",
-  "aliases": [],
+  "hu": "elefántfül páfrány",
+  "aliases": [
+   "elefántfül-szarvasagancspáfrány"
+  ],
   "note": "",
   "categories": [
    "Páfrányok"
@@ -10037,12 +10039,11 @@
   "credit": "iNaturalist: (c) Frédéric Bacuez, some rights reserved (CC BY-NC), uploaded by Frédéric Bacuez",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/334098881/large.jpeg",
-    "credit": "iNaturalist: (c) Robin Pope, some rights reserved (CC BY-NC), uploaded by Robin Pope"
+    "image": "images/efd540b3-c9b.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "pteris-cretica",
