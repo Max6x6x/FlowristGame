@@ -8868,18 +8868,9 @@
    {
     "image": "images/0eecbc9b-998.jpg",
     "credit": "Saját feltöltés"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/3026518/large.JPG",
-    "credit": "iNaturalist: (c) David Renoult, some rights reserved (CC BY-NC), uploaded by David Renoult"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/27826455/large.jpeg",
-    "credit": "iNaturalist: (c) lkaf, some rights reserved (CC BY-NC)"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "alocasia-portodora",
