@@ -15462,19 +15462,18 @@
  {
   "id": "rhipsalidopsis-gaertneri",
   "latin": "Rhipsalidopsis gaertneri",
-  "hu": "Hatiora gaertneri",
+  "hu": "húsvéti kaktusz",
   "aliases": [],
-  "note": "",
+  "note": "Hatiora gaertneri",
   "categories": [
    "Virágos cserepes dísznövények"
   ],
-  "image": "images/76d9359511.jpg",
-  "credit": "iNaturalist: (c) Douglas Meyer, some rights reserved (CC BY-NC), uploaded by Douglas Meyer",
-  "verify": true,
+  "image": "images/4f75efbc-b01.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/167966925/large.jpeg",
-    "credit": "iNaturalist: (c) Douglas Meyer, some rights reserved (CC BY-NC), uploaded by Douglas Meyer"
+    "image": "images/e33ab483-2cf.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/113185731/large.jpeg",
