@@ -12135,7 +12135,7 @@
  {
   "id": "pittosporum-confertiflora",
   "latin": "Pittosporum confertiflora",
-  "hu": "",
+  "hu": "enyvesmag",
   "aliases": [],
   "note": "",
   "categories": [
@@ -12143,8 +12143,11 @@
   ],
   "image": "images/0af2b3c1fa.jpg",
   "credit": "Wikimedia Commons: Pittosporum tobira015.JPG",
-  "alt": [
-   "tömöttvirágú enyvesmag (ChatGPT: leíró, nem hivatalos)"
+  "more": [
+   {
+    "image": "images/47e641a3-5f9.jpg",
+    "credit": "Saját feltöltés"
+   }
   ]
  },
  {
