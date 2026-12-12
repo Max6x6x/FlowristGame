@@ -10048,14 +10048,14 @@
  {
   "id": "pteris-cretica",
   "latin": "Pteris cretica",
-  "hu": "krétai szárnyaspáfrány",
+  "hu": "szárnyaspáfrány",
   "aliases": [],
   "note": "",
   "categories": [
    "Páfrányok"
   ],
-  "image": "images/292797e59e.jpg",
-  "credit": "iNaturalist: (c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+  "image": "images/5aa3d4db-a93.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/480708749/large.jpg",
@@ -10070,8 +10070,7 @@
     "credit": "iNaturalist: (c) CARLOS VELAZCO, some rights reserved (CC BY-NC), uploaded by CARLOS VELAZCO"
    }
   ],
-  "src": "Schmidt Gábor",
-  "verify": true
+  "src": "Schmidt Gábor"
  },
  {
   "id": "caryota-mitis",
