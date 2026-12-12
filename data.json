@@ -10520,24 +10520,23 @@
   "categories": [
    "Kaktuszok, pozsgások"
   ],
-  "image": "images/96c2a1ce43.jpg",
-  "credit": "iNaturalist: no rights reserved",
+  "image": "images/0811a6ca-428.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/57631588/large.jpg",
     "credit": "iNaturalist: (c) onidiras-iNaturalist, some rights reserved (CC BY-NC), uploaded by onidiras-iNaturalist"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/63047261/large.png",
-    "credit": "iNaturalist: (c) Jeir Ortega Galvan, some rights reserved (CC BY-NC), uploaded by Jeir Ortega Galvan"
+    "image": "images/b4d5a167-130.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/82479312/large.jpg",
-    "credit": "iNaturalist: (c) Cheryl Gilbert, some rights reserved (CC BY-NC-SA), uploaded by Cheryl Gilbert"
+    "image": "images/a67f800c-f2a.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "echeveria-sp",
