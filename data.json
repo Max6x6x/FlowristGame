@@ -14599,8 +14599,10 @@
  {
   "id": "browallia-speciosa",
   "latin": "Browallia speciosa",
-  "hu": "pompás zafírvirág",
-  "aliases": [],
+  "hu": "Pompás viszályvirág",
+  "aliases": [
+   "pompás zafírvirág"
+  ],
   "note": "",
   "categories": [
    "Virágos cserepes dísznövények"
@@ -14617,8 +14619,7 @@
     "credit": "iNaturalist: (c) Mateo Hernandez Schmidt, some rights reserved (CC BY-NC-SA), uploaded by Mateo Hernandez Schmidt"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "calathea-crocata",
