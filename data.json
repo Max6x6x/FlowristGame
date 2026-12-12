@@ -12107,14 +12107,16 @@
  {
   "id": "pistacia-lentiscus",
   "latin": "Pistacia lentiscus",
-  "hu": "örökzöld pisztácia",
-  "aliases": [],
+  "hu": "Híoszi pisztáciafa",
+  "aliases": [
+   "örökzöld pisztácia"
+  ],
   "note": "",
   "categories": [
    "Vágott zöldek"
   ],
-  "image": "images/f46e427f86.jpg",
-  "credit": "iNaturalist: (c) anonymous, some rights reserved (CC BY-SA)",
+  "image": "images/6b24ab5e-670.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/106821640/large.jpeg",
