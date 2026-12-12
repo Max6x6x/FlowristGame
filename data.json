@@ -8956,26 +8956,21 @@
  {
   "id": "castanospermum-australe",
   "latin": "Castanospermum australe",
-  "hu": "ausztrál gesztenye",
+  "hu": "déligesztenye",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/895aad1e2d.jpg",
-  "credit": "iNaturalist: (c) Tatiana Gerus, some rights reserved (CC BY)",
+  "image": "images/166ac34d-4b1.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/72429715/large.jpeg",
-    "credit": "iNaturalist: (c) Martin Bennett, some rights reserved (CC BY-NC), uploaded by Martin Bennett"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/132262028/large.jpg",
-    "credit": "iNaturalist: (c) fkholfan, some rights reserved (CC BY-NC)"
+    "image": "images/d86bbf5e-7e5.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "chlorophytum-orchidastrum",
