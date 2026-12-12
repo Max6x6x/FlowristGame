@@ -11514,26 +11514,18 @@
  {
   "id": "asparagus-virgatus-treefern",
   "latin": "Asparagus virgatus (Treefern)",
-  "hu": "-",
+  "hu": "Virgácsos aszparágusz",
   "aliases": [],
   "note": "",
   "categories": [
    "Vágott zöldek"
   ],
-  "image": "images/6599540d64.jpg",
-  "credit": "iNaturalist: (c) Geoff Nichols, some rights reserved (CC BY-NC), uploaded by Geoff Nichols",
+  "image": "images/50641d28-0dc.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/15216678/large.jpg",
-    "credit": "iNaturalist: (c) Wynand Uys, some rights reserved (CC BY), uploaded by Wynand Uys"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/15200732/large.jpg",
-    "credit": "iNaturalist: (c) Wynand Uys, some rights reserved (CC BY), uploaded by Wynand Uys"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/64360238/large.jpeg",
-    "credit": "iNaturalist: (c) Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo"
+    "image": "images/950edda4-433.jpg",
+    "credit": "Saját feltöltés"
    }
   ]
  },
