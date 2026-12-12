@@ -9443,18 +9443,18 @@
  {
   "id": "hypoestes-phyllostachya",
   "latin": "Hypoestes phyllostachya",
-  "hu": "pettyeslevél",
+  "hu": "Szeplősarc",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/e00c2e5c7c.jpg",
-  "credit": "iNaturalist: no rights reserved, uploaded by 葉子",
+  "image": "images/502df68d-904.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/245086224/large.jpeg",
-    "credit": "iNaturalist: no rights reserved, uploaded by 葉子"
+    "image": "images/fb5705b9-853.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/113728689/large.jpg",
@@ -9465,8 +9465,7 @@
     "credit": "iNaturalist: (c) berenice_quezada, some rights reserved (CC BY-NC)"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "maranta-leuconeura",
