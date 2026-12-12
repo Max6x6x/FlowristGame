@@ -3902,7 +3902,7 @@
  },
  {
   "id": "platycodon-grandiflorus",
-  "latin": "Platycodon grandiflorus",
+  "latin": "Platycodon grandiflorum",
   "hu": "léggömbvirág",
   "aliases": [],
   "note": "",
@@ -3922,6 +3922,10 @@
    },
    {
     "image": "images/7ccce5b2-d95.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/97dd7c9e-d84.jpg",
     "credit": "Saját feltöltés"
    }
   ]
