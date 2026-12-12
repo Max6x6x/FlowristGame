@@ -10942,7 +10942,7 @@
  {
   "id": "basella-rubra",
   "latin": "Basella rubra",
-  "hu": "malabári spenót",
+  "hu": "malabár spenót",
   "aliases": [],
   "note": "",
   "categories": [
@@ -10964,8 +10964,7 @@
     "credit": "iNaturalist: (c) cvrey, some rights reserved (CC BY-NC)"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "ceropegia-sandersonii",
