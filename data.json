@@ -9643,16 +9643,21 @@
  {
   "id": "schefflera-arboricola",
   "latin": "Schefflera arboricola",
-  "hu": "sugárarália",
+  "hu": "Kislevelű sugárarália",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/4cada87043.jpg",
-  "credit": "Wikimedia Commons: Minnehaha Walk MRD 08.jpg",
+  "image": "images/ab72b2a3-188.jpg",
+  "credit": "Saját feltöltés",
   "src": "Maszlay: Virágkötő OKJ 2021 növénylista",
-  "verify": true
+  "more": [
+   {
+    "image": "images/8ef0415c-63a.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ]
  },
  {
   "id": "selaginella-martensii",
