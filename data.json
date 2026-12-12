@@ -10994,30 +10994,29 @@
   "id": "chlorophytum-comosum",
   "latin": "Chlorophytum comosum",
   "hu": "Csüngő csokrosinda",
-  "aliases": [],
+  "aliases": [
+   "csokrosinda",
+   "zöldike"
+  ],
   "note": "",
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/f2b2d4b811.jpg",
-  "credit": "iNaturalist: (c) truffletheguineapig, some rights reserved (CC BY-NC), uploaded by truffletheguineapig",
-  "verify": true,
+  "image": "images/78f8e677-5ce.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/283632587/large.jpeg",
-    "credit": "iNaturalist: (c) Sandra Falanga, some rights reserved (CC BY-NC), uploaded by Sandra Falanga"
+    "image": "images/bae478b9-39e.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/354883331/large.jpg",
-    "credit": "iNaturalist: (c) Tom Fletcher, some rights reserved (CC BY-NC), uploaded by Tom Fletcher"
+    "image": "images/e94ea2b0-95b.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/200200474/large.jpg",
     "credit": "iNaturalist: (c) bennybotany85, some rights reserved (CC BY-NC), uploaded by bennybotany85"
    }
-  ],
-  "alt": [
-   "csokrosinda (Maszlay)"
   ]
  },
  {
