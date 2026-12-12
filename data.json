@@ -11722,7 +11722,7 @@
  {
   "id": "equisetum-sp",
   "latin": "Equisetum sp.",
-  "hu": "",
+  "hu": "Zsurló",
   "aliases": [],
   "note": "",
   "categories": [
@@ -11732,21 +11732,13 @@
   "credit": "iNaturalist: (c) Irina Mitjushina, some rights reserved (CC BY-NC), uploaded by Irina Mitjushina",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/40383133/large.jpeg",
-    "credit": "iNaturalist: (c) Kate Turner, some rights reserved (CC BY-NC), uploaded by Kate Turner"
+    "image": "images/c6653475-4ef.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/92945087/large.jpeg",
-    "credit": "iNaturalist: (c) Patrick Hacker, some rights reserved (CC BY), uploaded by Patrick Hacker"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/59548486/large.jpg",
-    "credit": "iNaturalist: (c) Vladimir Bryukhov, some rights reserved (CC BY-NC), uploaded by Vladimir Bryukhov"
+    "image": "images/4751f598-54e.jpg",
+    "credit": "Saját feltöltés"
    }
-  ],
-  "alt": [
-   "moore-zsurló (Füvészkönyv, OCR)",
-   "zsurlófaj (ChatGPT: csoportszintű)"
   ]
  },
  {
