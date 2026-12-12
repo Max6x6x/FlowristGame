@@ -11651,9 +11651,9 @@
  {
   "id": "danae-racemosa",
   "latin": "Danae racemosa",
-  "hu": "fürtös dáné",
+  "hu": "Perzsa csodabogyó",
   "aliases": [
-   "alexandriai babér"
+   "Ruszkusz"
   ],
   "note": "",
   "categories": [
@@ -11663,16 +11663,15 @@
   "credit": "iNaturalist: (c) Marco Grandis, some rights reserved (CC BY-NC), uploaded by Marco Grandis",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/105672822/large.jpg",
-    "credit": "iNaturalist: (c) David Ashcroft, some rights reserved (CC BY), uploaded by David Ashcroft"
+    "image": "images/950a2a69-264.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/4131488/large.jpg",
     "credit": "iNaturalist: (c) adonis_wei, some rights reserved (CC BY-NC), uploaded by adonis_wei"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "dracaena-sanderiana-lucky-bamboo",
