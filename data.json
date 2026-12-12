@@ -9905,16 +9905,21 @@
  {
   "id": "humata-tyermanii-davallia-fejeensis",
   "latin": "Humata tyermanii (Davallia fejeensis)",
-  "hu": "",
-  "aliases": [],
+  "hu": "Pókpáfrány",
+  "aliases": [
+   "Nyúllábpáfrány"
+  ],
   "note": "",
   "categories": [
    "Páfrányok"
   ],
-  "image": "images/a9c81218f9.jpg",
-  "credit": "iNaturalist: (c) John B, some rights reserved (CC BY-NC), uploaded by John B",
-  "alt": [
-   "Tyerman-nyúllábpáfrány (ChatGPT: pontosítandó)"
+  "image": "images/e0f57708-9e1.jpg",
+  "credit": "Saját feltöltés",
+  "more": [
+   {
+    "image": "images/893cacbb-16e.jpg",
+    "credit": "Saját feltöltés"
+   }
   ]
  },
  {
