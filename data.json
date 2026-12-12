@@ -9567,19 +9567,24 @@
  {
   "id": "peperomia-caperata",
   "latin": "Peperomia caperata",
-  "hu": "Ráncoslevelű törpebors",
-  "aliases": [],
+  "hu": "törpebors",
+  "aliases": [
+   "Ráncoslevelű törpebors"
+  ],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
   "image": "images/c8c30efa9d.jpg",
   "credit": "iNaturalist: (c) guadalupepacheco, some rights reserved (CC BY-NC)",
-  "verify": true,
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/487160015/large.jpeg",
     "credit": "iNaturalist: (c) Augusto, some rights reserved (CC BY-NC), uploaded by Augusto"
+   },
+   {
+    "image": "images/d5a1a2a8-d67.jpg",
+    "credit": "Saját feltöltés"
    }
   ]
  },
