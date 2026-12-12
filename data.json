@@ -15549,24 +15549,23 @@
   "categories": [
    "Virágos cserepes dísznövények"
   ],
-  "image": "images/3e9e703121.jpg",
-  "credit": "iNaturalist: (c) Felipe Tubarão, some rights reserved (CC BY-NC), uploaded by Felipe Tubarão",
+  "image": "images/0ab33738-79f.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/287978242/large.jpg",
     "credit": "iNaturalist: (c) Pedro Alvaro Neves, some rights reserved (CC BY), uploaded by Pedro Alvaro Neves"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/117672899/large.jpeg",
-    "credit": "iNaturalist: (c) Victor Farjalla Pontes, some rights reserved (CC BY), uploaded by Victor Farjalla Pontes"
+    "image": "images/bf520e85-4f6.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/210148736/large.jpeg",
     "credit": "iNaturalist: (c) Victor Hugo Rebecchi Siqueira, some rights reserved (CC BY-NC), uploaded by Victor Hugo Rebecchi Siqueira"
    }
   ],
-  "src": "Maszlay: Virágkötő OKJ 2021 növénylista",
-  "verify": true
+  "src": "Maszlay: Virágkötő OKJ 2021 növénylista"
  },
  {
   "id": "senecio-cruentus",
