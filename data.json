@@ -8975,30 +8975,25 @@
  {
   "id": "chlorophytum-orchidastrum",
   "latin": "Chlorophytum orchidastrum",
-  "hu": "narancsszárú zöldike",
+  "hu": "narancsvulkán",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/204ca4fe81.jpg",
-  "credit": "iNaturalist: (c) Igor Azevedo, some rights reserved (CC BY-NC), uploaded by Igor Azevedo",
+  "image": "images/c662c7f5-c06.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/94147144/large.jpeg",
-    "credit": "iNaturalist: (c) Igor Azevedo, some rights reserved (CC BY-NC), uploaded by Igor Azevedo"
+    "image": "images/d3b7675d-114.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/13838216/large.jpeg",
-    "credit": "iNaturalist: (c) Theo Damen, some rights reserved (CC BY-NC), uploaded by Theo Damen"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/13838213/large.jpeg",
-    "credit": "iNaturalist: (c) Theo Damen, some rights reserved (CC BY-NC), uploaded by Theo Damen"
+    "image": "images/76f7011b-58d.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "codiaeum-variegatum",
