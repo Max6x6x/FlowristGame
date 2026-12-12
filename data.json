@@ -9424,18 +9424,20 @@
  },
  {
   "id": "fittonia-albinensis",
-  "latin": "Fittonia albinensis",
-  "hu": "",
+  "latin": "Fittonia albivensis",
+  "hu": "Hálóslevél",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/4b85d752a8.jpg",
-  "credit": "Wikimedia Commons: Acanthaceae leaf.jpg",
-  "more": [],
-  "alt": [
-   "fehéreres fittonia (ChatGPT: pontosítandó)"
+  "image": "images/c11d02d6-d4c.jpg",
+  "credit": "Saját feltöltés",
+  "more": [
+   {
+    "image": "images/31bd9639-81a.jpg",
+    "credit": "Saját feltöltés"
+   }
   ]
  },
  {
