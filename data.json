@@ -10770,7 +10770,7 @@
  {
   "id": "stapelia-sp",
   "latin": "Stapelia sp.",
-  "hu": "",
+  "hu": "Dögvirág",
   "aliases": [],
   "note": "",
   "categories": [
@@ -10778,8 +10778,15 @@
   ],
   "image": "images/1ea26fe5c5.jpg",
   "credit": "Wikimedia Commons: Aasblume Aug 2005.jpg",
-  "alt": [
-   "dögvirágfaj (ChatGPT: csoportszintű)"
+  "more": [
+   {
+    "image": "images/eb95577a-aae.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/6ebdeeb7-a34.jpg",
+    "credit": "Saját feltöltés"
+   }
   ]
  },
  {
