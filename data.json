@@ -8938,30 +8938,19 @@
  {
   "id": "calathea-rosea-picta",
   "latin": "Calathea rosea-picta",
-  "hu": "",
+  "hu": "Medál levelű zebralevél",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/3e875ef95a.jpg",
-  "credit": "iNaturalist: (c) Alex Lee, some rights reserved (CC BY-NC), uploaded by Alex Lee",
+  "image": "images/d7da0187-990.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/41749726/large.jpeg",
-    "credit": "iNaturalist: (c) timendez, some rights reserved (CC BY-NC), uploaded by timendez"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/260064842/large.jpg",
-    "credit": "iNaturalist: (c) Annette Herz, some rights reserved (CC BY), uploaded by Annette Herz"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/95691358/large.jpg",
-    "credit": "iNaturalist: (c) dhfischer, some rights reserved (CC BY), uploaded by dhfischer"
+    "image": "images/d6a8c87d-370.jpg",
+    "credit": "Saját feltöltés"
    }
-  ],
-  "alt": [
-   "rózsás zebralevél (ChatGPT: gyanús)"
   ]
  },
  {
