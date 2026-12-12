@@ -10590,8 +10590,10 @@
  {
   "id": "gymnocalycium-sp",
   "latin": "Gymnocalycium sp.",
-  "hu": "",
-  "aliases": [],
+  "hu": "Kelyhes kaktusz",
+  "aliases": [
+   "csupaszkehely kaktusz"
+  ],
   "note": "",
   "categories": [
    "Kaktuszok, pozsgások"
@@ -10611,9 +10613,6 @@
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/233028647/large.jpg",
     "credit": "iNaturalist: (c) Analía Benavidez, some rights reserved (CC BY-NC), uploaded by Analía Benavidez"
    }
-  ],
-  "alt": [
-   "csupaszkehely-kaktuszfaj (ChatGPT: csoportszintű)"
   ]
  },
  {
