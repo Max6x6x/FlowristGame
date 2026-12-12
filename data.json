@@ -10618,16 +10618,19 @@
  {
   "id": "haworthia-fasciata",
   "latin": "Haworthia fasciata",
-  "hu": "",
+  "hu": "Pompás szemölcsliliom",
   "aliases": [],
   "note": "",
   "categories": [
    "Kaktuszok, pozsgások"
   ],
-  "image": "images/5e58b013c0.jpg",
-  "credit": "Wikimedia Commons: 1 Haworthia fasciata -MBB Kabeljouws River.jpg",
-  "alt": [
-   "sávos szemölcsliliom (ChatGPT: gyanús)"
+  "image": "images/3ab4ac28-b23.jpg",
+  "credit": "Saját feltöltés",
+  "more": [
+   {
+    "image": "images/c6b81609-62c.jpg",
+    "credit": "Saját feltöltés"
+   }
   ]
  },
  {
