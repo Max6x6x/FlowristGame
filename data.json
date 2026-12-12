@@ -10198,19 +10198,18 @@
  {
   "id": "cycas-revoluta",
   "latin": "Cycas revoluta",
-  "hu": "japán cikász",
+  "hu": "Cikászpálma",
   "aliases": [],
   "note": "",
   "categories": [
    "Pálmák"
   ],
-  "image": "images/75183beed5.jpg",
-  "credit": "iNaturalist: (c) kuqi_baba, some rights reserved (CC BY-NC), uploaded by kuqi_baba",
-  "verify": true,
+  "image": "images/4934621f-aad.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/36463017/large.jpeg",
-    "credit": "iNaturalist: (c) kuroshio, some rights reserved (CC BY-NC), uploaded by kuroshio"
+    "image": "images/94d01ece-83a.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/257697638/large.jpeg",
