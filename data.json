@@ -14965,7 +14965,9 @@
   "id": "hoya-carnosa",
   "latin": "Hoya carnosa",
   "hu": "húsos viaszvirág",
-  "aliases": [],
+  "aliases": [
+   "viaszvirág"
+  ],
   "note": "",
   "categories": [
    "Virágos cserepes dísznövények"
@@ -14986,8 +14988,7 @@
     "credit": "iNaturalist: (c) yusufung, some rights reserved (CC BY-NC), uploaded by yusufung"
    }
   ],
-  "src": "Schmidt Gábor",
-  "verify": true
+  "src": "Schmidt Gábor"
  },
  {
   "id": "hydrangea-macrophylla",
