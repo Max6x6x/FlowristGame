@@ -11231,8 +11231,8 @@
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/a75d7908d0.jpg",
-  "credit": "iNaturalist: (c) Ganjar Cahyadi, some rights reserved (CC BY-NC), uploaded by Ganjar Cahyadi",
+  "image": "images/4b949cb6-a8a.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/65889183/large.jpg",
@@ -11247,8 +11247,7 @@
     "credit": "iNaturalist: (c) scallions, some rights reserved (CC BY), uploaded by scallions"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "senecio-macroglossus",
