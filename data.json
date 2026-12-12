@@ -11824,30 +11824,23 @@
  {
   "id": "eucalyptus-populifolia",
   "latin": "Eucalyptus populifolia",
-  "hu": "",
+  "hu": "Populus",
   "aliases": [],
   "note": "",
   "categories": [
    "Vágott zöldek"
   ],
-  "image": "images/9f77f1a2ec.jpg",
-  "credit": "iNaturalist: (c) beth2320, some rights reserved (CC BY-NC)",
+  "image": "images/59ce955c-22d.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/26672173/large.jpeg",
-    "credit": "iNaturalist: no rights reserved, uploaded by Vale Jenny Conolly"
+    "image": "images/5b43dcd7-8f4.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/200182084/large.jpeg",
-    "credit": "iNaturalist: (c) Broke Bulga Landcare, some rights reserved (CC BY-NC), uploaded by Broke Bulga Landcare"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/57477217/large.jpg",
-    "credit": "iNaturalist: (c) Greg Tasney, some rights reserved (CC BY-SA), uploaded by Greg Tasney"
+    "image": "images/bf21e8f7-ab3.jpg",
+    "credit": "Saját feltöltés"
    }
-  ],
-  "alt": [
-   "nyárlevelű eukaliptusz (ChatGPT: pontosítandó)"
   ]
  },
  {
