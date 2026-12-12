@@ -9726,16 +9726,15 @@
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/3063d03c29.jpg",
-  "credit": "iNaturalist: (c) billy liar, some rights reserved (CC BY-NC-SA)",
+  "image": "images/2540c4b8-91b.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/71025046/large.jpg",
-    "credit": "iNaturalist: (c) Mokkie, some rights reserved (CC BY-SA)"
+    "image": "images/537ff4fa-f97.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "adiantum-tenerum",
