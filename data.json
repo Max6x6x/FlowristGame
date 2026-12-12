@@ -10201,7 +10201,9 @@
   "id": "cycas-revoluta",
   "latin": "Cycas revoluta",
   "hu": "Cikászpálma",
-  "aliases": [],
+  "aliases": [
+   "Japán cikász"
+  ],
   "note": "",
   "categories": [
    "Pálmák"
@@ -10210,7 +10212,7 @@
   "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "images/94d01ece-83a.jpg",
+    "image": "images/e954c726-78a.jpg",
     "credit": "Saját feltöltés"
    },
    {
