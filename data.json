@@ -9517,26 +9517,27 @@
  {
   "id": "pandanus-veitchii",
   "latin": "Pandanus veitchii",
-  "hu": "Veitch-csavarpálma",
-  "aliases": [],
+  "hu": "csavarpálma",
+  "aliases": [
+   "Veitch-csavarpálma"
+  ],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/9cbc0e43fc.jpg",
-  "credit": "iNaturalist: (c) dannyhou, some rights reserved (CC BY-NC)",
+  "image": "images/b135c120-680.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/182513615/large.jpg",
-    "credit": "iNaturalist: (c) Deb Rudis, some rights reserved (CC BY-NC), uploaded by Deb Rudis"
+    "image": "images/57139da5-74e.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/597492677/large.jpg",
-    "credit": "iNaturalist: (c) Rob Ferber, some rights reserved (CC BY-NC), uploaded by Rob Ferber"
+    "image": "images/11d7a66b-0e3.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "pachira-aquatica",
