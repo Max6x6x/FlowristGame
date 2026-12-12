@@ -10375,8 +10375,8 @@
   "categories": [
    "Pálmák"
   ],
-  "image": "images/0ce88262ed.jpg",
-  "credit": "iNaturalist: (c) ChuSR, some rights reserved (CC BY-NC), uploaded by ChuSR",
+  "image": "images/32bbe7bd-0f9.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/69810679/large.jpg",
@@ -10385,10 +10385,6 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/138155148/large.jpeg",
     "credit": "iNaturalist: (c) Alexander Rumpel, some rights reserved (CC BY-NC), uploaded by Alexander Rumpel"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/119284924/large.jpeg",
-    "credit": "iNaturalist: (c) brucedc, some rights reserved (CC BY-NC), uploaded by brucedc"
    }
   ],
   "src": "Wikidata/iNaturalist + Schmidt Gábor egyezik"
