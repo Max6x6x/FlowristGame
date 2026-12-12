@@ -10766,7 +10766,6 @@
   ],
   "image": "images/1073eec297.jpg",
   "credit": "iNaturalist: (c) leewarren, some rights reserved (CC BY-NC)",
-  "verify": true,
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/68748539/large.jpg",
@@ -10780,9 +10779,6 @@
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/56963349/large.jpg",
     "credit": "iNaturalist: (c) Jean-Philippe BASUYAUX, some rights reserved (CC BY-NC), uploaded by Jean-Philippe BASUYAUX"
    }
-  ],
-  "alt": [
-   "anyósnyelv / tigrislevél (Maszlay)"
   ]
  },
  {
