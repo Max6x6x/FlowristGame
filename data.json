@@ -9886,16 +9886,21 @@
  {
   "id": "hemionitis-arifolia",
   "latin": "Hemionitis arifolia",
-  "hu": "szívpáfrány",
+  "hu": "Pajzspáfrány",
   "aliases": [],
   "note": "",
   "categories": [
    "Páfrányok"
   ],
-  "image": "images/0cc97d8849.jpg",
-  "credit": "Wikimedia Commons: Hemionitis arifolia - Lyman Plant House, Smith College - DSC04278.JPG",
+  "image": "images/18453bff-f34.jpg",
+  "credit": "Saját feltöltés",
   "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "more": [
+   {
+    "image": "images/d6c94cfb-b33.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ]
  },
  {
   "id": "humata-tyermanii-davallia-fejeensis",
