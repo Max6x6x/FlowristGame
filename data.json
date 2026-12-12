@@ -9356,28 +9356,23 @@
  {
   "id": "ficus-elastica",
   "latin": "Ficus elastica",
-  "hu": "Szobafikusz",
+  "hu": "Gumilevelű szobafikusz",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/fc4c74d72b.jpg",
-  "credit": "iNaturalist: (c) Yoav Daniel Bar-Ness, some rights reserved (CC BY), uploaded by Yoav Daniel Bar-Ness",
-  "verify": true,
+  "image": "images/b64088fa-f90.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/1871878/large.JPG",
-    "credit": "iNaturalist: (c) toasty36, some rights reserved (CC BY-NC), uploaded by toasty36"
+    "image": "images/de6f617d-15a.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/14335883/large.jpg",
-    "credit": "iNaturalist: (c) Igmar Grewar, some rights reserved (CC BY-NC), uploaded by Igmar Grewar"
+    "image": "images/573dce72-0da.jpg",
+    "credit": "Saját feltöltés"
    }
-  ],
-  "alt": [
-   "gumifa, szobafikusz (Maszlay)",
-   "fikusz (Schmidt Gábor)"
   ]
  },
  {
