@@ -11348,7 +11348,7 @@
  {
   "id": "tradescantia-albiflora",
   "latin": "Tradescantia albiflora",
-  "hu": "pletyka",
+  "hu": "Fehér virágú pletyka",
   "aliases": [
    "fehérpletyka"
   ],
@@ -11362,6 +11362,10 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/223239846/large.jpeg",
     "credit": "iNaturalist: (c) 江国彬, some rights reserved (CC BY-NC), uploaded by 江国彬"
+   },
+   {
+    "image": "images/a0847225-373.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
   "src": "Maszlay: Virágkötő OKJ 2021 növénylista"
