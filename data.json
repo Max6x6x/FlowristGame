@@ -15323,15 +15323,14 @@
  {
   "id": "pelargonium-hortorum",
   "latin": "Pelargonium hortorum",
-  "hu": "Közönséges Muskátli",
+  "hu": "Álló muskátli",
   "aliases": [],
   "note": "",
   "categories": [
    "Virágos cserepes dísznövények"
   ],
-  "image": "images/c02bcade67.jpg",
-  "credit": "iNaturalist: (c) Jadranko Albert, some rights reserved (CC BY-NC-SA)",
-  "verify": true,
+  "image": "images/33ec1d54-951.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/78443275/large.jpg",
@@ -15341,10 +15340,6 @@
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/8309302/large.jpeg",
     "credit": "iNaturalist: (c) Benjamin J. Dion, some rights reserved (CC BY-NC-SA), uploaded by Benjamin J. Dion"
    }
-  ],
-  "alt": [
-   "álló muskátli (Maszlay)",
-   "jellegzetes kerti muskátli (Schmidt Gábor)"
   ]
  },
  {
