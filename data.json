@@ -8895,21 +8895,16 @@
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/fdfb3a1e1f.jpg",
-  "credit": "iNaturalist: (c) Gerson Herrera, some rights reserved (CC BY-NC), uploaded by Gerson Herrera",
-  "verify": true,
+  "image": "images/c492c8d5-a58.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/4680687/large.jpeg",
-    "credit": "iNaturalist: (c) Sadot Ocon Morales, some rights reserved (CC BY-NC), uploaded by Sadot Ocon Morales"
+    "image": "images/d9f28b1a-7bd.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/51204603/large.jpeg",
     "credit": "iNaturalist: (c) Victoria Cervantes, some rights reserved (CC BY-NC-ND), uploaded by Victoria Cervantes"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/72525064/large.jpeg",
-    "credit": "iNaturalist: (c) Salvador Luna Vargas, some rights reserved (CC BY-NC), uploaded by Salvador Luna Vargas"
    }
   ]
  },
