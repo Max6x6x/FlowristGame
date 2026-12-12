@@ -14719,16 +14719,17 @@
  {
   "id": "clivia-miniata",
   "latin": "Clivia miniata",
-  "hu": "Szobaliliom/Klívia",
+  "hu": "Klívia",
   "aliases": [
-   "narancsliliom"
+   "narancsliliom",
+   "Kafferliliom"
   ],
   "note": "",
   "categories": [
    "Virágos cserepes dísznövények"
   ],
-  "image": "images/7ee8ee45ae.jpg",
-  "credit": "iNaturalist: (c) Allister Starke, some rights reserved (CC BY-NC), uploaded by Allister Starke",
+  "image": "images/e5d85211-094.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/10662510/large.jpeg",
