@@ -9681,30 +9681,19 @@
  {
   "id": "stromanthe-sanguinea",
   "latin": "Stromanthe sanguinea",
-  "hu": "",
+  "hu": "Pompás dárdalevél",
   "aliases": [],
   "note": "",
   "categories": [
    "Cserepes levéldísznövények"
   ],
-  "image": "images/bbf4c1cfb4.jpg",
-  "credit": "iNaturalist: (c) Smithsonian Institution, National Museum of Natural History, Department of Botany, some rights reserved (CC BY-NC-SA)",
+  "image": "images/5f96d4c6-b3a.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/38467486/large.jpg",
-    "credit": "iNaturalist: (c) don945, some rights reserved (CC BY-NC)"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/207577113/large.jpg",
-    "credit": "iNaturalist: (c) Robison Araújo Silva, some rights reserved (CC BY-NC), uploaded by Robison Araújo Silva"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/434046303/large.jpeg",
-    "credit": "iNaturalist: (c) ssmeds, some rights reserved (CC BY-NC), uploaded by ssmeds"
+    "image": "images/2e81c6d3-de2.jpg",
+    "credit": "Saját feltöltés"
    }
-  ],
-  "alt": [
-   "véres sztromante (ChatGPT: gyanús)"
   ]
  },
  {
