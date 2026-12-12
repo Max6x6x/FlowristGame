@@ -10010,20 +10010,19 @@
   "categories": [
    "Páfrányok"
   ],
-  "image": "images/fe0260109a.jpg",
-  "credit": "iNaturalist: (c) Leon Perrie, some rights reserved (CC BY), uploaded by Leon Perrie",
+  "image": "images/0ec06135-0d3.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/119448338/large.jpg",
-    "credit": "iNaturalist: no rights reserved, uploaded by Jean-Paul Boerekamps"
+    "image": "images/5791ed93-875.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/53827488/large.jpg",
     "credit": "iNaturalist: (c) sandradennis, some rights reserved (CC BY-NC), uploaded by sandradennis"
    }
   ],
-  "src": "Maszlay: Virágkötő OKJ 2021 növénylista",
-  "verify": true
+  "src": "Maszlay: Virágkötő OKJ 2021 növénylista"
  },
  {
   "id": "platycerium-elephantotis",
