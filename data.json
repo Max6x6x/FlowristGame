@@ -10101,25 +10101,23 @@
  {
   "id": "chamaedorea-elegans",
   "latin": "Chamaedorea elegans",
-  "hu": "gyompálma / hegyi pálma",
-  "aliases": [],
+  "hu": "Mexikói bambuszpálma",
+  "aliases": [
+   "Gyompálma"
+  ],
   "note": "",
   "categories": [
    "Pálmák"
   ],
-  "image": "images/920fe9c0fe.jpg",
-  "credit": "iNaturalist: (c) Forest and Kim Starr, some rights reserved (CC BY)",
+  "image": "images/2656e29c-a6b.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/73105534/large.jpeg",
-    "credit": "iNaturalist: (c) Luis Humberto Vicente-Rivera, some rights reserved (CC BY-NC), uploaded by Luis Humberto Vicente-Rivera"
+    "image": "images/3cb64790-b14.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "Maszlay: Virágkötő OKJ 2021 növénylista",
-  "verify": true,
-  "alt": [
-   "mexikói gyompálma (Schmidt Gábor)"
-  ]
+  "src": "Maszlay: Virágkötő OKJ 2021 növénylista"
  },
  {
   "id": "chamaerops-humilis",
