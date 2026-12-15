@@ -13148,8 +13148,10 @@
  {
   "id": "talinum-paniculatum",
   "latin": "Talinum paniculatum",
-  "hu": "",
-  "aliases": [],
+  "hu": "opár gyöngye",
+  "aliases": [
+   "ékszer opár"
+  ],
   "note": "",
   "categories": [
    "Növényházi vágott virágok"
@@ -13158,20 +13160,17 @@
   "credit": "iNaturalist: no rights reserved, uploaded by 葉子",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/558382550/large.jpg",
-    "credit": "iNaturalist: (c) AlmndButtrToast, some rights reserved (CC BY-NC), uploaded by AlmndButtrToast"
+    "image": "images/011cc49f-6e5.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/45204210/large.jpeg",
-    "credit": "iNaturalist: no rights reserved, uploaded by 葉子"
+    "image": "images/d5b8b83b-b21.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/456792455/large.jpg",
     "credit": "iNaturalist: (c) 王學哲, some rights reserved (CC BY-NC), uploaded by 王學哲"
    }
-  ],
-  "alt": [
-   "bugás talinum (ChatGPT: leíró, nem hivatalos)"
   ]
  },
  {
