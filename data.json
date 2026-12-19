@@ -14521,7 +14521,9 @@
   "id": "begonia-elatior",
   "latin": "Begonia elatior",
   "hu": "virágos begónia",
-  "aliases": [],
+  "aliases": [
+   "sudár begónia"
+  ],
   "note": "",
   "categories": [
    "Virágos cserepes dísznövények"
@@ -14529,9 +14531,15 @@
   "image": "images/f9cd2e1e5c.jpg",
   "credit": "Wikimedia Commons: Begonia semperflorens.jpg",
   "src": "Maszlay: Virágkötő OKJ 2021 növénylista",
-  "verify": true,
-  "alt": [
-   "begónia (Schmidt Gábor)"
+  "more": [
+   {
+    "image": "images/b16af105-9bb.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/b084f4f5-634.jpg",
+    "credit": "Saját feltöltés"
+   }
   ]
  },
  {
