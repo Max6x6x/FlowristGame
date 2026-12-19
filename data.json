@@ -14542,30 +14542,28 @@
   "id": "bougainvillea-glabra",
   "latin": "Bougainvillea glabra",
   "hu": "kopasz murvafürt",
-  "aliases": [],
+  "aliases": [
+   "murvafürt"
+  ],
   "note": "",
   "categories": [
    "Virágos cserepes dísznövények"
   ],
   "image": "images/3c49d97987.jpg",
   "credit": "iNaturalist: (c) lawspear, some rights reserved (CC BY-NC)",
-  "verify": true,
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/279592/large.jpeg",
     "credit": "iNaturalist: (c) user:Lumbar, some rights reserved (CC BY-SA)"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/59434748/large.jpeg",
-    "credit": "iNaturalist: (c) K.A.Wickens, some rights reserved (CC BY-NC), uploaded by K.A.Wickens"
+    "image": "images/ff590618-262.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/56593804/large.jpg",
     "credit": "iNaturalist: (c) Derek Groves, some rights reserved (CC BY-NC), uploaded by Derek Groves"
    }
-  ],
-  "alt": [
-   "murvafürt (Maszlay)"
   ]
  },
  {
