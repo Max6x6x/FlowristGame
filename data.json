@@ -15063,8 +15063,8 @@
   "categories": [
    "Virágos cserepes dísznövények"
   ],
-  "image": "images/dc09749d85.jpg",
-  "credit": "iNaturalist: (c) Didier Levasseur, some rights reserved (CC BY-NC), uploaded by Didier Levasseur",
+  "image": "images/d978ee93-e67.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "images/ef990c40-faf.jpg",
@@ -15073,6 +15073,10 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/460004364/large.jpeg",
     "credit": "iNaturalist: (c) Vladimir Gostev, some rights reserved (CC BY-NC), uploaded by Vladimir Gostev"
+   },
+   {
+    "image": "images/aace9bb8-b7e.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
   "src": "Wikidata/iNaturalist + Schmidt Gábor egyezik"
