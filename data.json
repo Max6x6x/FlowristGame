@@ -5802,8 +5802,8 @@
   "categories": [
    "Lombozatukért is felhasználható lombhullató növények"
   ],
-  "image": "images/c78256462a.jpg",
-  "credit": "iNaturalist: (c) hoosiervagabond, some rights reserved (CC BY-NC), uploaded by hoosiervagabond",
+  "image": "images/7203bb35-3cc.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/372926556/large.jpeg",
@@ -5816,6 +5816,10 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/50579460/large.jpeg",
     "credit": "iNaturalist: (c) Gularjanz Grigoryi Mihajlovich, some rights reserved (CC BY-NC), uploaded by Gularjanz Grigoryi Mihajlovich"
+   },
+   {
+    "image": "images/17732890-0a8.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
   "src": "ChatGPT-gyűjtés, ellenőrizetlen"
