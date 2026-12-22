@@ -5225,16 +5225,20 @@
   "credit": "iNaturalist: (c) David Midgley, some rights reserved (CC BY-NC-ND)",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/244411204/large.jpg",
-    "credit": "iNaturalist: (c) Marco Grandis, some rights reserved (CC BY-NC), uploaded by Marco Grandis"
+    "image": "images/41a40417-f23.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/77632841/large.jpg",
-    "credit": "iNaturalist: (c) T. Pilath, some rights reserved (CC BY-NC), uploaded by T. Pilath"
+    "image": "images/fd7ddf5b-e55.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/14213902/large.jpg",
     "credit": "iNaturalist: (c) Hiromi kobori, some rights reserved (CC BY-NC), uploaded by Hiromi kobori"
+   },
+   {
+    "image": "images/853ba030-fa6.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
   "src": "Wikidata/iNaturalist + Maszlay egyezik"
