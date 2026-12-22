@@ -5398,7 +5398,7 @@
  },
  {
   "id": "sarothamus-scoparius",
-  "latin": "Sarothamus scoparius",
+  "latin": "Sarothamnus scoparius",
   "hu": "seprűzanót",
   "aliases": [],
   "note": "",
@@ -5406,7 +5406,17 @@
    "Fás szárukért is felhasználható lombhullató növények"
   ],
   "image": "images/bcb40f89ef.jpg",
-  "credit": "iNaturalist: (c) Ina Siebert, some rights reserved (CC BY-NC), uploaded by Ina Siebert"
+  "credit": "iNaturalist: (c) Ina Siebert, some rights reserved (CC BY-NC), uploaded by Ina Siebert",
+  "more": [
+   {
+    "image": "images/93de9c83-d34.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/305f0a19-f07.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ]
  },
  {
   "id": "ulmus-minor",
