@@ -5324,30 +5324,28 @@
  {
   "id": "salix-sepulcralis-erythroflexuosa",
   "latin": "Salix sepulcralis 'Erythroflexuosa'",
-  "hu": "vörös vesszejű csavart fűz",
-  "aliases": [],
+  "hu": "csavart fűz",
+  "aliases": [
+   "vörös vesszejű csavart fűz",
+   "csüngő fűz"
+  ],
   "note": "",
   "categories": [
    "Fás szárukért is felhasználható lombhullató növények"
   ],
-  "image": "images/04b9820312.jpg",
-  "credit": "iNaturalist: (c) Sonja Deneve, some rights reserved (CC BY-NC), uploaded by Sonja Deneve",
+  "image": "images/fb2b75ad-59d.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/118029326/large.jpeg",
-    "credit": "iNaturalist: (c) Sonja Deneve, some rights reserved (CC BY-NC), uploaded by Sonja Deneve"
+    "image": "images/3a702082-2dc.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/183919245/large.jpg",
-    "credit": "iNaturalist: (c) Roberto Ghiglia, some rights reserved (CC BY-NC), uploaded by Roberto Ghiglia"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/183921786/large.jpg",
-    "credit": "iNaturalist: (c) Roberto Ghiglia, some rights reserved (CC BY-NC), uploaded by Roberto Ghiglia"
+    "image": "images/d9537db3-3fa.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "salix-udensis-sekka",
