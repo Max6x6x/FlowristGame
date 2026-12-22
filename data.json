@@ -5657,9 +5657,11 @@
  },
  {
   "id": "physocarpos-opulifolius",
-  "latin": "Physocarpos opulifolius",
-  "hu": "kányabangita-levelű hólyagvessző",
-  "aliases": [],
+  "latin": "Physocarpus opulifolius",
+  "hu": "bangita-levelű hólyagvessző",
+  "aliases": [
+   "kányabangita-levelű hólyagvessző"
+  ],
   "note": "",
   "categories": [
    "Lombozatukért is felhasználható lombhullató növények"
@@ -5667,7 +5669,16 @@
   "image": "images/073ea01c1e.jpg",
   "credit": "iNaturalist: (c) hollyyoung, some rights reserved (CC BY-NC), uploaded by hollyyoung",
   "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "more": [
+   {
+    "image": "images/576af0ff-f09.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/3f27dd04-7e0.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ]
  },
  {
   "id": "populus-alba",
