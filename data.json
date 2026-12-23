@@ -6173,22 +6173,19 @@
   "categories": [
    "Virágukért is felhasználható lombhullató növények"
   ],
-  "image": "images/c4eb827189.jpg",
-  "credit": "iNaturalist: (c) Michael Stanton, some rights reserved (CC BY-NC), uploaded by Michael Stanton",
+  "image": "images/2c070313-efb.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/108613220/large.jpg",
-    "credit": "iNaturalist: (c) Kristina Necovska, some rights reserved (CC BY-NC-ND), uploaded by Kristina Necovska"
+    "image": "images/ce7cc5d5-5ba.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/107908736/large.jpg",
-    "credit": "iNaturalist: (c) Dinesh Valke, some rights reserved (CC BY-SA)"
+    "image": "images/4b64ffdd-aff.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "Wikidata/iNaturalist + Schmidt Gábor egyezik",
-  "alt": [
-   "télizöld japán lonc (Schmidt Gábor)"
-  ]
+  "src": "Wikidata/iNaturalist + Schmidt Gábor egyezik"
  },
  {
   "id": "magnolia-soulangeana",
