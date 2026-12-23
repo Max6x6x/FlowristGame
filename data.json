@@ -5856,17 +5856,19 @@
  {
   "id": "acacia-dawsonii",
   "latin": "Acacia dawsonii",
-  "hu": "",
+  "hu": "Dawson-akácia",
   "aliases": [],
   "note": "",
   "categories": [
    "Virágukért is felhasználható lombhullató növények"
   ],
-  "image": "images/34582a9a40.jpg",
-  "credit": "iNaturalist: (c) Kaitlyn, some rights reserved (CC BY-NC), uploaded by Kaitlyn",
-  "more": [],
-  "alt": [
-   "Dawson-akácia (ChatGPT: leíró, nem hivatalos)"
+  "image": "images/763c1549-0c0.jpg",
+  "credit": "Saját feltöltés",
+  "more": [
+   {
+    "image": "images/85d96948-99f.jpg",
+    "credit": "Saját feltöltés"
+   }
   ]
  },
  {
