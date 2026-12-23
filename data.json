@@ -6517,12 +6517,12 @@
   "categories": [
    "Virágukért is felhasználható lombhullató növények"
   ],
-  "image": "images/1dc676e1d2.jpg",
-  "credit": "iNaturalist: no rights reserved",
+  "image": "images/5447d4c2-6fa.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/159263742/large.jpeg",
-    "credit": "iNaturalist: (c) Patrick Hacker, some rights reserved (CC BY), uploaded by Patrick Hacker"
+    "image": "images/24ce785e-153.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/159263813/large.jpeg",
@@ -6531,6 +6531,10 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/27485301/large.jpeg",
     "credit": "iNaturalist: (c) Bernd Bäumler, some rights reserved (CC BY-NC), uploaded by Bernd Bäumler"
+   },
+   {
+    "image": "images/fb700294-8b6.jpg",
+    "credit": "Saját feltöltés"
    }
   ]
  },
