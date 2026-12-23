@@ -6547,8 +6547,8 @@
   "categories": [
    "Virágukért is felhasználható lombhullató növények"
   ],
-  "image": "images/da1a1937f3.jpg",
-  "credit": "iNaturalist: (c) Σάββας Ζαφειρίου (Savvas Zafeiriou), some rights reserved (CC BY-NC), uploaded by Σάββας Ζαφειρίου (Savvas Zafeiriou)",
+  "image": "images/e0b78cf2-43c.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/42400570/large.jpg",
@@ -6559,14 +6559,11 @@
     "credit": "iNaturalist: (c) Σάββας Ζαφειρίου (Savvas Zafeiriou), some rights reserved (CC BY-NC), uploaded by Σάββας Ζαφειρίου (Savvas Zafeiriou)"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/51524230/large.jpeg",
-    "credit": "iNaturalist: (c) Σάββας Ζαφειρίου (Savvas Zafeiriou), some rights reserved (CC BY-NC), uploaded by Σάββας Ζαφειρίου (Savvas Zafeiriou)"
+    "image": "images/87075446-fcd.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "Wikidata/iNaturalist + Schmidt Gábor egyezik",
-  "alt": [
-   "tamariska (Schmidt Gábor)"
-  ]
+  "src": "Wikidata/iNaturalist + Schmidt Gábor egyezik"
  },
  {
   "id": "viburnum-opulus-roseum",
