@@ -6086,22 +6086,23 @@
   "id": "lagerstroemia-indica",
   "latin": "Lagerstroemia indica",
   "hu": "kínai selyemvirágfa",
-  "aliases": [],
+  "aliases": [
+   "kínai selyemmirtusz"
+  ],
   "note": "",
   "categories": [
    "Virágukért is felhasználható lombhullató növények"
   ],
-  "image": "images/75100ef391.jpg",
-  "credit": "iNaturalist: (c) Rich_Yang, some rights reserved (CC BY-NC), uploaded by Rich_Yang",
-  "verify": true,
+  "image": "images/ab173019-f3e.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/273276339/large.jpg",
     "credit": "iNaturalist: (c) Diego Monsores, some rights reserved (CC BY-NC), uploaded by Diego Monsores"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/302684301/large.jpg",
-    "credit": "iNaturalist: (c) Tom Ameye, some rights reserved (CC BY-NC), uploaded by Tom Ameye"
+    "image": "images/af9c8c85-046.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/93866513/large.jpg",
