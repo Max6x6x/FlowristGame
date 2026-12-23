@@ -6269,7 +6269,9 @@
   "id": "prunus-serrulata",
   "latin": "Prunus serrulata",
   "hu": "Japán cseresznye",
-  "aliases": [],
+  "aliases": [
+   "Japán díszcseresznye"
+  ],
   "note": "",
   "categories": [
    "Virágukért is felhasználható lombhullató növények"
@@ -6282,12 +6284,16 @@
     "credit": "iNaturalist: (c) John Luck, some rights reserved (CC BY-NC), uploaded by John Luck"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/30084777/large.jpeg",
-    "credit": "iNaturalist: no rights reserved, uploaded by Jenny Christianson"
+    "image": "images/5e07d02f-756.jpg",
+    "credit": "Saját feltöltés"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/64934544/large.jpg",
-    "credit": "iNaturalist: (c) heliamphora, some rights reserved (CC BY-NC)"
+    "image": "images/2bcc31b5-8c4.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/31f98cf7-3d5.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
   "src": "Wikidata/iNaturalist + Schmidt Gábor egyezik"
