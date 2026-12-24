@@ -6766,7 +6766,21 @@
   "image": "images/0b487415a6.jpg",
   "credit": "iNaturalist: (c) cpumerci, some rights reserved (CC BY-NC), uploaded by cpumerci",
   "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "verify": true,
+  "more": [
+   {
+    "image": "images/99686c05-b02.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/3162c45d-76c.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/36a3a54e-7a9.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ]
  },
  {
   "id": "clematis-vitalba",
