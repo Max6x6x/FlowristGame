@@ -8074,7 +8074,9 @@
   "id": "rhododendron-sp",
   "latin": "Rhododendron sp.",
   "hu": "Havasszépe",
-  "aliases": [],
+  "aliases": [
+   "Rododenron"
+  ],
   "note": "Havasszépe faj",
   "categories": [
    "Lomblevelű örökzöld növények"
