@@ -8132,20 +8132,27 @@
  {
   "id": "santolina-chamaecyparissus",
   "latin": "Santolina chamaecyparissus",
-  "hu": "cipruska",
-  "aliases": [],
+  "hu": "hamvas cipruska",
+  "aliases": [
+   "szürke cipruska"
+  ],
   "note": "",
   "categories": [
    "Lomblevelű örökzöld növények"
   ],
-  "image": "images/81ed6936b1.jpg",
-  "credit": "iNaturalist: (c) Muriel Bendel, some rights reserved (CC BY-NC), uploaded by Muriel Bendel",
-  "more": [],
-  "src": "Schmidt Gábor",
-  "verify": true,
-  "alt": [
-   "szürke cipruska (Schmidt Gábor)"
-  ]
+  "image": "images/bcd64785-d0b.jpg",
+  "credit": "Saját feltöltés",
+  "more": [
+   {
+    "image": "images/a89d715f-2c0.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/e9c94987-914.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ],
+  "src": "Schmidt Gábor"
  },
  {
   "id": "sempervivum-tectorum",
