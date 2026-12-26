@@ -8107,8 +8107,8 @@
   "categories": [
    "Lomblevelű örökzöld növények"
   ],
-  "image": "images/6327e552ad.jpg",
-  "credit": "iNaturalist: (c) faluke, some rights reserved (CC BY-NC), uploaded by faluke",
+  "image": "images/edbf938e-652.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/170644439/large.jpeg",
@@ -8121,6 +8121,10 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/173884858/large.jpeg",
     "credit": "iNaturalist: (c) Παναγιώτης Ραφαηλίδης, some rights reserved (CC BY-NC), uploaded by Παναγιώτης Ραφαηλίδης"
+   },
+   {
+    "image": "images/9e039199-59e.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
   "src": "Wikidata/iNaturalist + Schmidt Gábor egyezik"
