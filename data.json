@@ -7693,14 +7693,16 @@
  {
   "id": "elaeagnus-ebbingei",
   "latin": "Elaeagnus ebbingei",
-  "hu": "hibrid ezüstfa",
-  "aliases": [],
+  "hu": "széleslevelű ezüstfa",
+  "aliases": [
+   "örökzöld ezüstfa"
+  ],
   "note": "",
   "categories": [
    "Lomblevelű örökzöld növények"
   ],
-  "image": "images/4e597e5921.jpg",
-  "credit": "iNaturalist: (c) mikeybabes, some rights reserved (CC BY-NC)",
+  "image": "images/a5006ad3-e13.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/276169912/large.jpeg",
@@ -7711,12 +7713,15 @@
     "credit": "iNaturalist: (c) reinderw, some rights reserved (CC BY-NC), uploaded by reinderw"
    },
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/122160139/large.jpeg",
-    "credit": "iNaturalist: (c) shnynzn, some rights reserved (CC BY-NC)"
+    "image": "images/83aafa28-090.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/156da614-077.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "euonymus-japonicus",
