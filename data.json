@@ -11426,7 +11426,9 @@
   "id": "monstera-obliqua",
   "latin": "Monstera obliqua",
   "hu": "Majom levél",
-  "aliases": [],
+  "aliases": [
+   "könnyezőpálma"
+  ],
   "note": "",
   "categories": [
    "Ámpolnanövények"
