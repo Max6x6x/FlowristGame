@@ -60,8 +60,8 @@
   "categories": [
    "Palántaként is forgalmazott egynyári növények"
   ],
-  "image": "images/0f679d5d85.jpg",
-  "credit": "iNaturalist: (c) julianisilva, some rights reserved (CC BY-NC)",
+  "image": "images/6dcd1fda-a6f.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "images/dfa02965-563.jpg",
@@ -70,6 +70,10 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/247440603/large.jpg",
     "credit": "iNaturalist: (c) Leandro Belga, some rights reserved (CC BY-NC), uploaded by Leandro Belga"
+   },
+   {
+    "image": "images/a8368cde-977.jpg",
+    "credit": "Saját feltöltés"
    }
   ]
  },
