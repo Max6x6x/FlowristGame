@@ -11447,14 +11447,17 @@
  {
   "id": "muehlenbeckia-complexa",
   "latin": "Muehlenbeckia complexa",
-  "hu": "kusza drótcserje",
-  "aliases": [],
+  "hu": "angyalszőlő",
+  "aliases": [
+   "kusza drótcserje",
+   "kúszó keserűporclián"
+  ],
   "note": "",
   "categories": [
    "Ámpolnanövények"
   ],
-  "image": "images/483d58c546.jpg",
-  "credit": "iNaturalist: (c) James Gaither, some rights reserved (CC BY-NC-ND)",
+  "image": "images/e27b630a-968.jpg",
+  "credit": "Saját feltöltés",
   "more": [
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/1179353/large.jpg",
@@ -11469,8 +11472,7 @@
     "credit": "iNaturalist: no rights reserved, uploaded by Peter de Lange"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "nepenthes-sp",
