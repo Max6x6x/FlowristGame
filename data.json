@@ -11153,8 +11153,8 @@
   "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/246910701/large.jpeg",
-    "credit": "iNaturalist: (c) Pierre-Louis Stenger, some rights reserved (CC BY-NC), uploaded by Pierre-Louis Stenger"
+    "image": "images/041bf858-fb7.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "images/18a7159d-402.jpg",
@@ -11163,6 +11163,10 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/36388436/large.jpg",
     "credit": "iNaturalist: (c) cvrey, some rights reserved (CC BY-NC)"
+   },
+   {
+    "image": "images/fea04980-94c.jpg",
+    "credit": "Saját feltöltés"
    }
   ],
   "src": "ChatGPT-gyűjtés, ellenőrizetlen"
