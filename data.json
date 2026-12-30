@@ -756,14 +756,26 @@
  {
   "id": "plectranthus-forsteri",
   "latin": "Plectranthus forsteri",
-  "hu": "illatos kakassarkantyú",
-  "aliases": [],
+  "hu": "bársonyos kakassarkantyú",
+  "aliases": [
+   "illatos kakassarkantyú"
+  ],
   "note": "dugványozással szaporított",
   "categories": [
    "Palántaként is forgalmazott egynyári növények"
   ],
   "image": "images/1404f00647.jpg",
-  "credit": "Wikimedia Commons: Plectranthus forsteri2 ies.jpg"
+  "credit": "Wikimedia Commons: Plectranthus forsteri2 ies.jpg",
+  "more": [
+   {
+    "image": "images/6e96bc2f-e94.jpg",
+    "credit": "Saját feltöltés"
+   },
+   {
+    "image": "images/4f8273ac-354.jpg",
+    "credit": "Saját feltöltés"
+   }
+  ]
  },
  {
   "id": "portulaca-grandiflora",
