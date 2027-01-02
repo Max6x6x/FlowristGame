@@ -12759,18 +12759,9 @@
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/3130653/large.jpg",
     "credit": "iNaturalist: (c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/137772/large.jpg",
-    "credit": "iNaturalist: (c) dracophylla, some rights reserved (CC BY-NC-SA)"
-   },
-   {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/29207673/large.jpg",
-    "credit": "iNaturalist: (c) Reiner Richter, some rights reserved (CC BY-NC-SA), uploaded by Reiner Richter"
    }
   ],
-  "src": "ChatGPT-gyűjtés, ellenőrizetlen",
-  "verify": true
+  "src": "ChatGPT-gyűjtés, ellenőrizetlen"
  },
  {
   "id": "xerophyllum-tenax-beargrass",
