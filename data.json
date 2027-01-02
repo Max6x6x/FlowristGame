@@ -2031,12 +2031,16 @@
   "credit": "Saját feltöltés",
   "more": [
    {
-    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/8047942/large.jpeg",
-    "credit": "iNaturalist: (c) Stacie Wolny, some rights reserved (CC BY-NC), uploaded by Stacie Wolny"
+    "image": "images/4d8df8cc-c5a.jpg",
+    "credit": "Saját feltöltés"
    },
    {
     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/352654676/large.jpg",
     "credit": "iNaturalist: (c) Nicolas HELITAS, some rights reserved (CC BY-NC), uploaded by Nicolas HELITAS"
+   },
+   {
+    "image": "images/d0c2bbb9-7db.jpg",
+    "credit": "Saját feltöltés"
    }
   ]
  },
